@@ -1,0 +1,35 @@
+.hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 120px 24px 80px; position: relative; z-index: 1; }
+.inner { max-width: 820px; display: flex; flex-direction: column; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); color: var(--accent-emerald); font-size: 0.78rem; font-weight: 600; font-family: var(--font-mono); padding: 6px 14px; border-radius: 100px; margin-bottom: 28px; letter-spacing: 0.06em; text-transform: uppercase; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-emerald); animation: pulseDot 2s ease-in-out infinite; }
+.greeting { font-size: 1rem; color: var(--text-muted); font-family: var(--font-mono); margin-bottom: 6px; }
+.name { font-size: clamp(3.2rem, 9vw, 6.5rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; margin-bottom: 20px; background: linear-gradient(135deg, #fff 0%, #94A3B8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.roleLine { font-size: clamp(1rem, 2.8vw, 1.4rem); font-family: var(--font-mono); color: var(--text-secondary); margin-bottom: 22px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center; min-height: 2em; }
+.prefix { color: var(--text-muted); }
+.typed { color: var(--accent-cyan); font-weight: 600; }
+.cursor { color: var(--accent-cyan); animation: blink 1s step-end infinite; }
+.tagline { font-size: clamp(0.95rem, 2.2vw, 1.15rem); color: var(--text-secondary); max-width: 540px; line-height: 1.85; margin-bottom: 36px; }
+.ctaGroup { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-bottom: 60px; }
+.btnPrimary, .btnGhost { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 12px; font-size: 0.9rem; font-weight: 600; transition: all 0.3s; }
+.btnPrimary { background: var(--accent-indigo); color: #fff; }
+.btnPrimary:hover { background: #5253cc; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(99,102,241,0.35); }
+.btnGhost { background: transparent; color: var(--text-primary); border: 1px solid rgba(255,255,255,0.12); }
+.btnGhost:hover { background: rgba(255,255,255,0.05); transform: translateY(-2px); }
+.stats { display: flex; align-items: center; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 16px; padding: 22px 28px; flex-wrap: wrap; justify-content: center; gap: 0; }
+.statItem { display: flex; flex-direction: column; align-items: center; padding: 8px 24px; gap: 4px; }
+.statNum { font-size: 2rem; font-weight: 700; font-family: var(--font-mono); color: var(--accent-indigo); line-height: 1; }
+.statSuffix { font-size: 1.2rem; }
+.statLabel { font-size: 0.7rem; color: var(--text-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap; }
+.divider { width: 1px; height: 36px; background: rgba(255,255,255,0.07); flex-shrink: 0; }
+.scrollHint { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.68rem; font-family: var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.scrollLine { width: 1px; height: 38px; background: linear-gradient(to bottom, var(--accent-indigo), transparent); animation: scrollAnim 2s ease-in-out infinite; }
+@keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes scrollAnim { 0%{opacity:0;transform:scaleY(0);transform-origin:top} 50%{opacity:1;transform:scaleY(1)} 100%{opacity:0;transform:scaleY(0);transform-origin:bottom} }
+@media (max-width: 480px) {
+  .stats { padding: 16px; }
+  .statItem { padding: 6px 14px; }
+  .statNum { font-size: 1.5rem; }
+  .ctaGroup { flex-direction: column; align-items: stretch; }
+  .ctaGroup a { justify-content: center; }
+}

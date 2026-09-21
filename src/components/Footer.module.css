@@ -1,0 +1,9 @@
+.footer { border-top: 1px solid var(--border-subtle); padding: 30px 0; position: relative; z-index: 1; }
+.inner { max-width: 1100px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.logo { font-family: var(--font-mono); font-size: 1rem; font-weight: 600; }
+.b { color: var(--accent-indigo); }
+.copy { font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono); }
+.links { display: flex; gap: 18px; }
+.links a { font-size: 0.82rem; color: var(--text-muted); transition: color 0.3s; }
+.links a:hover { color: var(--accent-indigo); }
+@media (max-width: 500px) { .inner { flex-direction: column; text-align: center; } }
