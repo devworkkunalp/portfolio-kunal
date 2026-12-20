@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none" role="img" aria-label="AI Automated Maintenance Planner Pipeline Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#111A30"/>
+    </linearGradient>
+    <linearGradient id="nodeIndigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="nodeCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="nodeEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.06"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06B6D4"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="540" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#6366F1" stroke-opacity="0.07" stroke-width="1">
+    <path d="M0 60 H800 M0 120 H800 M0 180 H800 M0 240 H800 M0 300 H800 M0 360 H800 M0 420 H800 M0 480 H800"/>
+    <path d="M80 0 V540 M160 0 V540 M240 0 V540 M320 0 V540 M400 0 V540 M480 0 V540 M560 0 V540 M640 0 V540 M720 0 V540"/>
+  </g>
+
+  <!-- Header bar -->
+  <rect x="32" y="28" width="736" height="44" rx="10" fill="#080B12" fill-opacity="0.8" stroke="#6366F1" stroke-opacity="0.3"/>
+  <circle cx="56" cy="50" r="5" fill="#10B981"/>
+  <text x="72" y="55" fill="#F1F5F9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">AI AUTOMATED PLANNER PIPELINE · SYSTEM ARCHITECTURE</text>
+  <text x="612" y="55" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">CONFIDENTIAL CLIENT</text>
+
+  <!-- Stage 1: Ingestion -->
+  <rect x="44" y="108" width="208" height="118" rx="14" fill="url(#nodeIndigo)" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="64" y="134" fill="#818CF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">01 · INGEST &amp; NORMALISE</text>
+  <text x="64" y="160" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Work Orders &amp; Logs</text>
+  <text x="64" y="182" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Tickets, PDFs, asset history</text>
+  <text x="64" y="202" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Crew skills, SLA &amp; parts</text>
+
+  <!-- Stage 2: RAG Retrieval -->
+  <rect x="296" y="108" width="208" height="118" rx="14" fill="url(#nodeCyan)" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="316" y="134" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">02 · RAG CONTEXT LAYER</text>
+  <text x="316" y="160" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Domain Retrieval</text>
+  <text x="316" y="182" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• SOPs &amp; safety manuals</text>
+  <text x="316" y="202" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Historical repair vectors</text>
+
+  <!-- Stage 3: Agentic Planner -->
+  <rect x="548" y="108" width="208" height="118" rx="14" fill="url(#nodeIndigo)" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="568" y="134" fill="#818CF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">03 · AGENTIC PLANNER</text>
+  <text x="568" y="160" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">LLM Plan Synthesis</text>
+  <text x="568" y="182" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Task sequencing &amp; routing</text>
+  <text x="568" y="202" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Structured JSON schedule</text>
+
+  <!-- Arrows top row -->
+  <line x1="252" y1="167" x2="290" y2="167" stroke="#06B6D4" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <line x1="504" y1="167" x2="542" y2="167" stroke="#818CF8" stroke-width="2" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Down arrow from Stage 3 to Stage 4 -->
+  <path d="M652 226 V266 H580" stroke="#06B6D4" stroke-width="2" fill="none" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 4: Validation & Guardrails -->
+  <rect x="330" y="274" width="244" height="118" rx="14" fill="url(#nodeCyan)" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="350" y="300" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">04 · VERIFY &amp; GUARDRAILS</text>
+  <text x="350" y="326" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Constraint &amp; Human Review</text>
+  <text x="350" y="348" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Schema, shift &amp; SLA rules</text>
+  <text x="350" y="368" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Exception queue for ops leads</text>
+
+  <!-- Arrow Stage 4 to Stage 5 -->
+  <line x1="330" y1="333" x2="290" y2="333" stroke="#818CF8" stroke-width="2" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Stage 5: Dispatch & Sync -->
+  <rect x="44" y="274" width="240" height="118" rx="14" fill="url(#nodeEmerald)" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="64" y="300" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">05 · DISPATCH &amp; FEEDBACK</text>
+  <text x="64" y="326" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Live Schedule Execution</text>
+  <text x="64" y="348" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Push to CMMS / ops portal</text>
+  <text x="64" y="368" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">• Audit log &amp; eval telemetry</text>
+
+  <!-- Bottom telemetry bar -->
+  <rect x="44" y="428" width="712" height="78" rx="12" fill="#080B12" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="68" y="456" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">ORCHESTRATION</text>
+  <text x="68" y="482" fill="#F1F5F9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">Agentic Workflow + Tool Calls</text>
+
+  <line x1="312" y1="442" x2="312" y2="492" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="334" y="456" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">RETRIEVAL</text>
+  <text x="334" y="482" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">Hybrid RAG + Metadata Filters</text>
+
+  <line x1="576" y1="442" x2="576" y2="492" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="598" y="456" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">RELIABILITY</text>
+  <text x="598" y="482" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600">Deterministic Checks</text>
+</svg>
